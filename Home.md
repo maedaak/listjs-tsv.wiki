@@ -1,6 +1,6 @@
 ## 今後の拡張予定
 - 画面デザインの見直し
-- ドキュメント(Readme.md)の整備
+- ドキュメント(Readme.md https://github.com/maedaak/listjs-tsv/blob/main/Readme.md )の整備
 
 ## 現状の評価
 - レスポンスは１万件でも問題ない
