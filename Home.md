@@ -1,4 +1,4 @@
-# List.jsとtsvによる書誌検索「１万件」サンプルページの開発について
+# 開発について
 
 ## ドキュメント
 - Readme.md ( https://github.com/maedaak/listjs-tsv/blob/main/Readme.md ) にあり。
